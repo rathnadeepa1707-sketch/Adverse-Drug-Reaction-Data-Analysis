@@ -1,4 +1,4 @@
-# Statin Adverse Event Analysis
+# <p align="center">Statin Adverse Event Analysis</p>
 
 ## Project Overview
 
