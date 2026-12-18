@@ -2,9 +2,9 @@
 
 ## Project Overview
 
--This project analyses publicly reported adverse drug reactions for two medicines from the same drug class: Atorvastatin and Rosuvastatin.
--Both medicines belong to the Statin class (HMG-CoA reductase inhibitors).
--The analysis uses publicly available FDA openFDA data to identify and compare the top 10 most frequently reported adverse reactions for each medicine.
+- This project analyses publicly reported adverse drug reactions for two medicines from the same drug class: Atorvastatin and Rosuvastatin.
+- Both medicines belong to the Statin class (HMG-CoA reductase inhibitors).
+- The analysis uses publicly available FDA openFDA data to identify and compare the top 10 most frequently reported adverse reactions for each medicine.
 
 ## Objectives
 
@@ -42,20 +42,20 @@
 
 ## Key Findings
 
--The notebook generates the top 10 reactions, report counts, comparison table, chart, and medicine label checks when executed.
+- The notebook generates the top 10 reactions, report counts, comparison table, chart, and medicine label checks when executed.
 
 ## Important Limitations
 
--Spontaneous adverse-event reports do not prove that a medicine caused a reaction.
--Report counts cannot establish the actual incidence or probability of an adverse reaction because the total number of medicine users is unknown.
--Reports may also contain incomplete information, duplicate entries, and reporting bias.
+- Spontaneous adverse-event reports do not prove that a medicine caused a reaction.
+- Report counts cannot establish the actual incidence or probability of an adverse reaction because the total number of medicine users is  unknown.
+- Reports may also contain incomplete information, duplicate entries, and reporting bias.
 
 ## Conclusion
 
--The analysis helps identify commonly reported reactions for Atorvastatin and Rosuvastatin.
--However, report counts alone cannot establish which medicine is safer.
--Further research using patient characteristics, exposure data, clinical studies, and controlled observational studies is required.
+- The analysis helps identify commonly reported reactions for Atorvastatin and Rosuvastatin.
+- However, report counts alone cannot establish which medicine is safer.
+- Further research using patient characteristics, exposure data, clinical studies, and controlled observational studies is required.
 
 ## Disclaimer
 
--This project is for educational and data-analysis purposes only. It is not medical advice.
+- This project is for educational and data-analysis purposes only. It is not medical advice.
